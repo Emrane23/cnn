@@ -1,0 +1,17 @@
+# Fichiers Python compilés
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environnement virtuel (NE JAMAIS COMMITER ÇA)
+venv/
+.venv/
+env/
+
+# Modèle de Deep Learning (TROP VOLUMINEUX)
+*.h5
+*.keras
+
+# Dossier d'uploads (images utilisateur)
+static/uploads/
